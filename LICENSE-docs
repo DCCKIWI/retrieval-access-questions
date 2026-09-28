@@ -1,0 +1,20 @@
+Documentation and fixture prose licence
+
+Copyright 2026 Sterling Industrial Group Limited (trading as Fractional Direct)
+
+The documentation in this repository (every .md file) and the invented fixture
+prose (fixtures/*.jsonl and fixtures/*.json) are licensed under the Creative
+Commons Attribution 4.0 International licence (CC BY 4.0).
+
+The full legal code is at:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Human-readable summary:
+https://creativecommons.org/licenses/by/4.0/
+
+Attribution: "retrieval-access-questions, Sterling Industrial Group Limited
+(trading as Fractional Direct), CC BY 4.0", with a link to the repository and
+an indication of any changes made.
+
+Code in this repository (every .py file) is licensed separately under the
+Apache License, Version 2.0; see LICENSE and NOTICE.

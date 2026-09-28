@@ -1,0 +1,36 @@
+{
+  "estimator": {
+    "tenant_id": "t_harbour",
+    "person_id": "p_aroha",
+    "scopes": [
+      "scope:production",
+      "scope:sales"
+    ],
+    "policy_version": 1
+  },
+  "factory_lead": {
+    "tenant_id": "t_harbour",
+    "person_id": "p_sione",
+    "scopes": [
+      "scope:install",
+      "scope:production"
+    ],
+    "policy_version": 1
+  },
+  "accounts": {
+    "tenant_id": "t_harbour",
+    "person_id": "p_linda",
+    "scopes": [
+      "scope:finance"
+    ],
+    "policy_version": 1
+  },
+  "installer": {
+    "tenant_id": "t_harbour",
+    "person_id": "p_mere",
+    "scopes": [
+      "scope:install"
+    ],
+    "policy_version": 1
+  }
+}
