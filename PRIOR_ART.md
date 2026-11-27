@@ -1,6 +1,6 @@
 # Prior art
 
-Scan date: 28 September 2026, updated 29 September. Anything in this space moves monthly, so re-check versions before relying on a line.
+Scan date: 28 September 2026, updated 29 September; Semantica added 27 November. Anything in this space moves monthly, so re-check versions before relying on a line.
 
 Evidence grades:
 - **Primary**: the project's own docs, release notes, licence file or repo.
@@ -61,6 +61,7 @@ Notes:
 | RAGFlow | Deep document understanding and citation-grounded answers. Very active (v0.26.0 in June 2026). | Apache-2.0 | Secondary |
 | R2R (SciPhi) | Hybrid search, knowledge graphs, user and document management behind a REST API. Closest in shape to "RAG as a service". | MIT | Primary |
 | LlamaIndex Qdrant hybrid integration | Shows the knobs that matter in practice: separate top-k for the sparse and dense legs, then fusion. | MIT | Primary for features; licence To verify |
+| Semantica | A Python knowledge-graph and "context graph" library: about 40 ingestors, entity and relation extraction, conflict detection between sources, decision records, and W3C PROV-O provenance export. Its access control is a per-namespace permission dictionary held in memory that search does not consult, and its bundled API is protected by one shared key, so results are not trimmed per person. Its unreleased grounded-context assembler withdraws registered summaries and citations when the evidence behind them is retracted: close to gap 4 for derived content, but not for grants. The email ingestor (IMAP or POP3 with a password) keeps recipients as metadata, not as who may read the message. Version 0.8.0; first release November 2025. | MIT | Primary (repo read at `084a6d4`, 26 Nov 2026); the assembler from its changelog and reference docs, not its code |
 
 These all bring their own user model, permission model and storage. Adopting any of them wholesale means running a second governance system beside the one that owns grants. They are worth reading for ingestion pipelines, chunking and citation formats.
 
